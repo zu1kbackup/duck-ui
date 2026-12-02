@@ -12,6 +12,10 @@ dist
 dist-ssr
 *.local
 
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
 # Editor directories and files
 .vscode/*
 /vscode/*
@@ -24,3 +28,15 @@ dist-ssr
 *.sln
 *.sw?
 .env
+
+post.md
+CLAUDE.md
+# Playwright
+test-results/
+playwright-report/
+
+# Local session notes
+WORK_LOG.md
+
+# agent worktrees
+.claude/worktrees/
